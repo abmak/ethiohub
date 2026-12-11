@@ -96,7 +96,7 @@ flutter build apk --release          # Android APK
 flutter build ios --release          # iOS (needs macOS and Xcode)
 ```
 
-The release APK is in `mobile/build/app/outputs/flutter-apk/app-release.apk` (55.9 MB, signed with the debug key). The iOS build needs a Mac with Xcode.
+The release APK is in `mobile/build/app/outputs/flutter-apk/app-release.apk` (56.0 MB, signed with the debug key). The iOS build needs a Mac with Xcode.
 
 On Windows, `mobile/android/gradle.properties` sets `kotlin.incremental=false`. Without it the Gradle build fails with "Could not close incremental caches". If the error comes back, delete `mobile/build` and build again.
 
