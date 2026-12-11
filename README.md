@@ -59,6 +59,7 @@ curl http://127.0.0.1:4100/health
 | Key | Meaning |
 | --- | --- |
 | `ETHIOHUB_PORT` | API port. Default `4100`. |
+| `HOST` | Listen address. Default `127.0.0.1`. Use `0.0.0.0` on a server. |
 | `DATABASE_URL` | PostgreSQL connection string, e.g. `postgresql://postgres:postgres@127.0.0.1:5437/ethiohub` |
 | `JWT_SECRET` | Secret used to sign tokens. Change it in production. |
 | `JWT_EXPIRES_IN` | Token lifetime, e.g. `7d` |

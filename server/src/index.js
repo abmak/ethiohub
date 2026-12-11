@@ -22,6 +22,7 @@ import { pool, query } from './db.js';
 
 const app = express();
 const PORT = Number(process.env.ETHIOHUB_PORT || process.env.PORT || 4100);
+const HOST = process.env.HOST || '127.0.0.1';
 
 app.use(helmet({ crossOriginResourcePolicy: false }));
 app.use(cors({ origin: process.env.CORS_ORIGIN || '*' }));
@@ -87,8 +88,8 @@ io.on('connection', (socket) => {
   });
 });
 
-httpServer.listen(PORT, '127.0.0.1', () => {
-  console.log(`[api] EthioHub API on http://127.0.0.1:${PORT}`);
+httpServer.listen(PORT, HOST, () => {
+  console.log(`[api] EthioHub API on http://${HOST}:${PORT}`);
 });
 
 const shutdown = async () => {
