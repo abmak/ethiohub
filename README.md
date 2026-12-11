@@ -142,6 +142,23 @@ These are free public servers. They are fine for demos and small use, but they h
 
 You can log in with the email, the username or the phone number.
 
+## Live deployment
+
+| What | URL |
+| --- | --- |
+| API | http://196.189.155.179:4100 |
+| Admin portal | http://196.189.155.179:8087 |
+| Android APK | http://196.189.155.179:8087/EthioHub-1.0.0.apk |
+
+On the VPS the code is in `~/ethiohub`. PM2 runs `ethiohub-api` (API, port 4100) and `ethiohub-admin` (admin portal and `/api` proxy, port 8087). The database is the Docker container `ethiohub-db` on port 5437.
+
+Build an APK that uses the live API:
+
+```bash
+cd mobile
+flutter build apk --release --dart-define=API_BASE_URL=http://196.189.155.179:4100
+```
+
 ## API overview
 
 Base path `/api`. Send `Authorization: Bearer <token>` for protected routes.
