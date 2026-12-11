@@ -63,13 +63,15 @@ const PEOPLE = [
 ];
 
 const POSTS = [
-  { author: 'hanna.events', body: 'Sunset session confirmed for Friday 🌅 Live band, coffee, and the best view in town. #addislife #music', media: [img('1501386761578-eac5c94b800a')], location: 'Entoto Park, Addis Ababa' },
-  { author: 'selam', body: 'Morning light at the Entoto hills. Some days the city just gives you a photograph. #photography #ethiopia', media: [img('1501785888041-af3ef285b470')], location: 'Entoto, Addis Ababa' },
-  { author: 'dawit.dev', body: 'Flutter meetup slides are live. 80 people, 4 talks, endless coffee. Thank you Addis Tech Community ☕️ #flutter #tech', media: [img('1517048676732-d65bc937f952')], location: 'Sarit Expo Centre' },
+  { author: 'hanna.events', body: 'Timkat is near. Sunset rehearsal with the choir on Friday 🌅 Live band and buna after. #addislife #timkat', media: [img('1501386761578-eac5c94b800a')], location: 'Entoto Park, Addis Ababa' },
+  { author: 'selam', body: 'Morning light over the Blue Nile. Bahir Dar, you are beautiful. #photography #ethiopia', media: [img('1501785888041-af3ef285b470')], location: 'Bahir Dar' },
+  { author: 'dawit.dev', body: 'Mekelle build night was full. 80 builders, 4 talks, endless coffee ☕️ Thank you all. #flutter #tech', media: [img('1517048676732-d65bc937f952')], location: 'Mekelle' },
   { author: 'merkato', body: 'New single-origin Yirgacheffe is on the bar today. Come taste it before the evening acoustic set. #coffee', media: [img('1509042239860-f550ce710b93')], location: 'Merkato Coffee House, Bole' },
-  { author: 'abebe', body: 'Trail run on Sunday, 12km, easy pace. Who joins? #running #meetup', media: [img('1551632811-561732d1e306')], location: 'Entoto Trail' },
-  { author: 'hanna.events', body: 'Rooftop networking night — founders, designers and investors. Applications close Thursday. #networking', media: [img('1528605248644-14dd04022da1')], location: 'Skylight Hotel' },
-  { author: 'selam', body: 'Food, friends and a long table. Best kind of Saturday. #social', media: [img('1504674900247-0877df9cc836'), img('1517248135467-4c7edcad34c4')], location: 'Meskel Square' },
+  { author: 'abebe', body: 'Sunday trail run at the Bishoftu crater lakes, 12km, easy pace. Who joins? #running #meetup', media: [img('1551632811-561732d1e306')], location: 'Bishoftu' },
+  { author: 'hanna.events', body: 'Rooftop networking night in Bole — founders, designers and investors. Applications close Thursday. #networking', media: [img('1528605248644-14dd04022da1')], location: 'Bole, Addis Ababa' },
+  { author: 'selam', body: 'Injera, tibs and one long table in Harar. Best kind of Saturday. #social #food', media: [img('1504674900247-0877df9cc836'), img('1517248135467-4c7edcad34c4')], location: 'Harar Jugol' },
+  { author: 'merkato', body: 'Buna ceremony this Saturday. Three rounds, popcorn and many stories. Come early. #coffee #culture', media: [], location: 'Merkato Coffee House, Bole' },
+  { author: 'dawit.dev', body: 'New members from Hawassa and Jimma joined the community this week. Say hello 👋 #community', media: [], location: null },
   { author: 'techclub', body: 'Community poll: should the next workshop cover Flutter animations or Node.js performance? Comment below 👇 #community', media: [], location: null },
 ];
 
@@ -90,7 +92,7 @@ const EVENTS = [
   },
   {
     organizer: 'merkato', kind: 'event', title: 'Coffee Cupping Workshop',
-    description: 'Learn to taste and score Ethiopian single origins with our head roaster. All materials included.',
+    description: 'Taste and score Yirgacheffe, Harar and Sidamo beans with our head roaster. All materials included.',
     cover: img('1509042239860-f550ce710b93'), category: 'food', days: 9,
     venue: 'Merkato Coffee House', address: 'Cameroon Street, Bole', city: 'Addis Ababa',
     lat: 9.0106, lng: 38.7866, paid: true, price: 350, capacity: 25, featured: false,
@@ -103,40 +105,40 @@ const EVENTS = [
     lat: 9.0127, lng: 38.7901, paid: true, price: 1200, capacity: 60, approval: true, featured: false,
   },
   {
-    organizer: 'abebe', kind: 'meetup', title: 'Sunday Trail Run',
-    description: 'Easy 12km trail run with coffee at the end. Meet at the Entoto gate at 06:30.',
+    organizer: 'abebe', kind: 'meetup', title: 'Blue Nile Trail Run',
+    description: 'Easy 12km run along the Blue Nile with buna at the end. Meet at the old bridge at 06:30.',
     cover: img('1551632811-561732d1e306'), category: 'sports', days: 4, hours: 7,
-    venue: 'Entoto Gate', address: 'Entoto Road', city: 'Addis Ababa',
-    lat: 9.0955, lng: 38.7588, paid: false, price: 0, capacity: 15,
+    venue: 'Blue Nile Bridge', address: 'Abay River', city: 'Bahir Dar',
+    lat: 11.5936, lng: 37.3908, paid: false, price: 0, capacity: 15,
   },
   {
     organizer: 'selam', kind: 'meetup', title: 'Golden Hour Photography Walk',
-    description: 'A casual photo walk through the old town. Phones and cameras welcome. 6 spots left.',
+    description: 'A casual photo walk inside the old walled city. Phones and cameras welcome. 6 spots left.',
     cover: img('1501785888041-af3ef285b470'), category: 'photography', days: 7, hours: 16,
-    venue: 'Merkato Old Town', address: 'Dubai Tera', city: 'Addis Ababa',
-    lat: 9.0345, lng: 38.7408, paid: false, price: 0, capacity: 12,
+    venue: 'Jugol Wall', address: 'Old Town', city: 'Harar',
+    lat: 9.3117, lng: 42.1181, paid: false, price: 0, capacity: 12,
   },
   {
     organizer: 'merkato', kind: 'meetup', title: 'Language Exchange Evening',
-    description: 'Practice Amharic, English and French over coffee and pastries. Beginners are welcome.',
+    description: 'Practice Amharic, Sidama, English and French over buna and pastries. Beginners are welcome.',
     cover: img('1529156069898-49953e39b3ac'), category: 'social', days: 10, hours: 18,
-    venue: 'Merkato Coffee House', address: 'Cameroon Street, Bole', city: 'Addis Ababa',
-    lat: 9.0106, lng: 38.7866, paid: false, price: 0, capacity: 30,
+    venue: 'Lake Hawassa Promenade', address: 'Lakefront', city: 'Hawassa',
+    lat: 7.0433, lng: 38.4830, paid: false, price: 0, capacity: 30,
   },
   {
     organizer: 'techclub', kind: 'meetup', title: 'Startup Founders Breakfast',
-    description: 'Monthly breakfast for early-stage founders. Invite-only room after registration.',
+    description: 'Monthly breakfast for early-stage founders from Adama, Bishoftu and Addis. Invite-only room after registration.',
     cover: img('1521737604893-d14cc237f11d'), category: 'business', days: 14, hours: 8,
-    venue: 'Hyatt Regency', address: 'Meskel Square', city: 'Addis Ababa',
-    lat: 9.0111, lng: 38.7534, paid: false, price: 0, capacity: 20,
+    venue: 'Adama Business Center', address: 'Franko Area', city: 'Adama',
+    lat: 8.5410, lng: 39.2689, paid: false, price: 0, capacity: 20,
   },
 ];
 
 const COMMUNITIES = [
-  { owner: 'techclub', name: 'Addis Tech Community', description: 'Developers, designers and founders building in Ethiopia. Weekly meetups and workshops.', category: 'technology', cover: img('1556761175-b413da4baf72') },
-  { owner: 'selam', name: 'Ethiopian Photographers', description: 'Share work, join photo walks and learn from each other. All formats welcome.', category: 'photography', cover: img('1501785888041-af3ef285b470') },
-  { owner: 'abebe', name: 'Trail & Adventure Club', description: 'Weekend hikes, runs and trips around Addis and beyond.', category: 'sports', cover: img('1551632811-561732d1e306') },
-  { owner: 'merkato', name: 'Coffee Culture', description: 'For people who take their coffee seriously. Cupping, brewing and bean talk.', category: 'food', cover: img('1501339847302-ac426a4a7cbb') },
+  { owner: 'techclub', name: 'Addis Tech Community', description: 'Developers, designers and founders building across Ethiopia. Weekly meetups and workshops.', category: 'technology', cover: img('1556761175-b413da4baf72') },
+  { owner: 'selam', name: 'Ethiopian Photographers', description: 'Share work and join photo walks from Entoto to Harar. All formats welcome.', category: 'photography', cover: img('1501785888041-af3ef285b470') },
+  { owner: 'abebe', name: 'Ethiopian Trail & Adventure', description: 'Weekend hikes and runs in the Rift Valley, Bale and the Simien Mountains.', category: 'sports', cover: img('1551632811-561732d1e306') },
+  { owner: 'merkato', name: 'Buna Culture', description: 'Yirgacheffe, Harar and Sidamo beans. Cupping, brewing and bean talk.', category: 'food', cover: img('1501339847302-ac426a4a7cbb') },
 ];
 
 async function main() {
@@ -200,13 +202,13 @@ async function main() {
   }
 
   // Stories
-  for (const [username, media] of [
-    ['hanna.events', img('1501281668745-f7f57925c3b4', 700)],
-    ['selam', img('1502920917128-1aa500764cbd', 700)],
-    ['merkato', img('1501339847302-ac426a4a7cbb', 700)],
+  for (const [username, media, caption] of [
+    ['hanna.events', img('1501281668745-f7f57925c3b4', 700), 'Buna before the rehearsal'],
+    ['selam', img('1502920917128-1aa500764cbd', 700), 'Sunset over Entoto'],
+    ['merkato', img('1501339847302-ac426a4a7cbb', 700), 'Fresh roast at Merkato'],
   ]) {
     await query('INSERT INTO stories (author_id, media_url, caption) VALUES ($1,$2,$3)',
-      [ids[username], media, 'Today in Addis']);
+      [ids[username], media, caption]);
   }
 
   // Events

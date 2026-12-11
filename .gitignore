@@ -54,3 +54,6 @@ Thumbs.db
 *.log
 tmp/
 dist/
+
+# Kotlin build session
+mobile/android/.kotlin/
